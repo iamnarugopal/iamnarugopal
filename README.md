@@ -1,54 +1,96 @@
-<h1 align="center">~ 💖 𝐇𝐢, 𝐈'𝐦 𝐍𝐚𝐫𝐮 𝐆𝐨𝐩𝐚𝐥 👋 💖 ~</h1>
+<h1 align="center">Hi, I'm Naru Gopal 👋</h1>
 
-<div align='center'>
-  <p align='center'>
-    <a href="https://github.com/iamnarugopal"><img height="30" src="images/github.svg"></a>&nbsp;&nbsp;
-    <a href="https://www.linkedin.com/in/iamnarugopal"><img height="30" src="images/linkedin.svg"></a>&nbsp;&nbsp;
-    <a href="https://www.facebook.com/iamnarugopal"><img height="30" src="images/facebook.svg"></a>&nbsp;&nbsp;
-    <a href="https://www.instagram.com/iamnarugopal"><img height="30" src="images/instagram.svg"></a>&nbsp;&nbsp;
-    <a href="https://t.me/iamnarugopal"><img height="30" src="images/telegram.svg"></a>&nbsp;&nbsp;
-    <a href="mailto:veeruk0217@gmail.com"><img height="30" src="images/gmail.svg"></a>&nbsp;&nbsp;
-  </p>
-</div>
+<h3 align="center">Senior Front-End Developer · React.js & Next.js</h3>
 
-### About me
+<p align="center">📍 Delhi, India</p>
 
-- 💻 Frontend Dev vibin' with React JS, Next JS, JavaScript (ES6+), TypeScript and all things UI.
+<p align="center">
+  <a href="https://narugopal.vercel.app"><b>Portfolio</b></a>
+</p>
 
-- ⚡ Obsessive about smooth UX, snappy interfaces, and clean code that just works.
+<p align="center">
+  <a href="https://www.linkedin.com/in/iamnarugopal"><img height="30" src="images/linkedin.svg" alt="LinkedIn"></a>&nbsp;&nbsp;
+  <a href="mailto:veeruk0217@gmail.com"><img height="30" src="images/gmail.svg" alt="Email"></a>&nbsp;&nbsp;
+  <a href="https://t.me/iamnarugopal"><img height="30" src="images/telegram.svg" alt="Telegram"></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/iamnarugopal"><img height="30" src="images/instagram.svg" alt="Instagram"></a>&nbsp;&nbsp;
+  <a href="https://www.facebook.com/iamnarugopal"><img height="30" src="images/facebook.svg" alt="Facebook"></a>
+</p>
 
-- 📱 Building for web + mobile-responsive experiences that look good on any screen.
+## About me
 
-- 🌍 Into open source, side projects, and learning cool new tools on the go.
+I have 8+ years of experience in web design and development. I started in UI/UX and web design, and now build scalable, responsive and fast web applications with React, Next.js and TypeScript.
 
-- 🛠️ Currently leveling up backend skills (hello Node 👋) for that fullstack energy.
+- 🧱 Reusable component architecture and state management
+- ⚡ Performance work: SSR, SSG, ISR and fewer unnecessary re-renders
+- ♿ Accessible, responsive interfaces following WCAG and ARIA practices
+- 🤖 AI-assisted development with Claude, Cursor, GitHub Copilot and ChatGPT
+- 🎓 Pursuing an MCA at Amity University Online (2025–2027)
 
-### Core Skills
-![React JS](https://img.shields.io/badge/React_JS-000?logo=React&style=for-the-badge)
-![Next JS](https://img.shields.io/badge/-Next_JS-000?&logo=Next.js&style=for-the-badge)
-![JavaScript (ES6+)](https://img.shields.io/badge/-JavaScript-000?&logo=JavaScript&style=for-the-badge)
-![Typescript](https://img.shields.io/badge/-TypeScript-000?&logo=TypeScript&style=for-the-badge)
-![HTML5](https://img.shields.io/badge/-HTML5-000?&logo=HTML5&style=for-the-badge)
-![CSS3](https://img.shields.io/badge/-CSS3-000?&logo=CSS&style=for-the-badge)
+## Featured projects
 
-### State Management
-![Redux Toolkit](https://img.shields.io/badge/-Redux_Toolkit-000?&logo=Redux&style=for-the-badge)
-![Zustand](https://img.shields.io/badge/-Zustand-000?&logo=foodpanda&style=for-the-badge)
-![Jotai](https://img.shields.io/badge/-Jotai-000?&logo=ghostery&style=for-the-badge)
+| Project | What it is | Built with | Links |
+| --- | --- | --- | --- |
+| **AI Interview System** | Automated technical interviews with dynamic questions and performance evaluation (MCA major project) | Next.js, Fastify, MySQL, ElevenLabs | [Code](https://github.com/iamnarugopal/ai-interview) |
+| **Online Compiler** | Write and run code in the browser | Next.js, TypeScript, Monaco Editor | [Live](https://narugopal-compiler.vercel.app) · [Code](https://github.com/iamnarugopal/compiler) |
+| **Chess PWA** | Installable chess game against the Stockfish engine | Next.js, TypeScript, chess.js | [Live](https://narugopal-chess.vercel.app) · [Code](https://github.com/iamnarugopal/chess) |
+| **Quiz** | Quiz web app | Next.js, TypeScript, Tailwind CSS | [Live](https://narugopal-funquiz.vercel.app) · [Code](https://github.com/iamnarugopal/quiz) |
+| **Notelo** | Notes app for mobile | React Native, Expo, TypeScript | [Code](https://github.com/iamnarugopal/notelo) |
 
-### Styling & UI
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-000?&logo=Tailwindcss&style=for-the-badge)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-000?&logo=Bootstrap&style=for-the-badge)
-![SASS](https://img.shields.io/badge/-SASS-000?&logo=SASS&style=for-the-badge)
-![Material UI](https://img.shields.io/badge/-Material_UI-000?&logo=Mui&style=for-the-badge)
-![Styled Components](https://img.shields.io/badge/-Styled_Components-000?&logo=htmx&style=for-the-badge)
-![Shadcn](https://img.shields.io/badge/-Shadcn/ui-000?&logo=shadcnui&style=for-the-badge)
-![React Bootstrap](https://img.shields.io/badge/-React_Bootstrap-000?&logo=Reactbootstrap&style=for-the-badge)
+## Professional work
 
-### Tools & APIs
-![GIT](https://img.shields.io/badge/-GIT-000?&logo=GIT&style=for-the-badge)
-![Postman](https://img.shields.io/badge/Postman-000?logo=postman&style=for-the-badge)
-![Axios](https://img.shields.io/badge/-Axios-000?&logo=Axios&style=for-the-badge)
-![Photoshop](https://img.shields.io/badge/-Photoshop-000?&logo=photopea&style=for-the-badge)
-![Figma](https://img.shields.io/badge/-Figma-000?&logo=Figma&style=for-the-badge)
-![FileZilla](https://img.shields.io/badge/-FileZilla-000?&logo=FileZilla&style=for-the-badge)
+- [**MinistryHire**](https://ministryhire.com): recruitment platform with candidate profiles, job matching, interview scheduling and analytics dashboards
+- [**MinistryHub**](https://jobs.ministryhub.org): job board with employer and candidate dashboards, search, filtering and application tracking
+- [**Liamtra**](https://liamtra.com): travel and service platform with dynamic service listings
+- **Disaster relief fund portal**: three role-based panels covering application review, approval and payment workflows
+
+## Tech stack
+
+**Core**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-000?style=for-the-badge&logo=typescript)
+![React](https://img.shields.io/badge/React-000?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs)
+![React Native](https://img.shields.io/badge/React_Native-000?style=for-the-badge&logo=react)
+![Expo](https://img.shields.io/badge/Expo-000?style=for-the-badge&logo=expo)
+
+**State and styling**
+
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-000?style=for-the-badge&logo=redux)
+![Zustand](https://img.shields.io/badge/Zustand-000?style=for-the-badge)
+![Jotai](https://img.shields.io/badge/Jotai-000?style=for-the-badge)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000?style=for-the-badge&logo=tailwindcss)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000?style=for-the-badge&logo=shadcnui)
+![Sass](https://img.shields.io/badge/Sass-000?style=for-the-badge&logo=sass)
+![Styled Components](https://img.shields.io/badge/Styled_Components-000?style=for-the-badge&logo=styledcomponents)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-000?style=for-the-badge&logo=bootstrap)
+
+**Testing**
+
+![Jest](https://img.shields.io/badge/Jest-000?style=for-the-badge&logo=jest)
+![Testing Library](https://img.shields.io/badge/Testing_Library-000?style=for-the-badge&logo=testinglibrary)
+
+**Backend and data**
+
+![Node.js](https://img.shields.io/badge/Node.js-000?style=for-the-badge&logo=nodedotjs)
+![Express](https://img.shields.io/badge/Express-000?style=for-the-badge&logo=express)
+![Fastify](https://img.shields.io/badge/Fastify-000?style=for-the-badge&logo=fastify)
+![GraphQL](https://img.shields.io/badge/GraphQL-000?style=for-the-badge&logo=graphql)
+![MongoDB](https://img.shields.io/badge/MongoDB-000?style=for-the-badge&logo=mongodb)
+![MySQL](https://img.shields.io/badge/MySQL-000?style=for-the-badge&logo=mysql)
+![Supabase](https://img.shields.io/badge/Supabase-000?style=for-the-badge&logo=supabase)
+
+**Cloud, tools and design**
+
+![AWS](https://img.shields.io/badge/AWS-000?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-000?style=for-the-badge&logo=docker)
+![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git)
+![Figma](https://img.shields.io/badge/Figma-000?style=for-the-badge&logo=figma)
+![Adobe XD](https://img.shields.io/badge/Adobe_XD-000?style=for-the-badge)
+![Photoshop](https://img.shields.io/badge/Photoshop-000?style=for-the-badge)
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=iamnarugopal&theme=algolia&hide_border=true" alt="GitHub contribution streak">
+</p>
