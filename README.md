@@ -36,12 +36,6 @@ I have 8+ years of experience in web design and development. I started in UI/UX 
 | **Quiz** | Quiz web app | Next.js, TypeScript, Tailwind CSS | [Live](https://narugopal-funquiz.vercel.app) · [Code](https://github.com/iamnarugopal/quiz) |
 | **Notelo** | Notes app for mobile | React Native, Expo, TypeScript | [Code](https://github.com/iamnarugopal/notelo) |
 
-## Professional work
-
-- [**MinistryHire**](https://ministryhire.com): recruitment platform with candidate profiles, job matching, interview scheduling and analytics dashboards
-- [**MinistryHub**](https://jobs.ministryhub.org): job board with employer and candidate dashboards, search, filtering and application tracking
-- [**Liamtra**](https://liamtra.com): travel and service platform with dynamic service listings
-- **Disaster relief fund portal**: three role-based panels covering application review, approval and payment workflows
 
 ## Tech stack
 
