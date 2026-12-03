@@ -26,16 +26,38 @@ I have 8+ years of experience in web design and development. I started in UI/UX 
 - 🤖 AI-assisted development with Claude, Cursor, GitHub Copilot and ChatGPT
 - 🎓 Pursuing an MCA at Amity University Online (2025–2027)
 
-## Featured projects
+## Main projects
 
 | Project | What it is | Built with | Links |
 | --- | --- | --- | --- |
-| **AI Interview System** | Automated technical interviews with dynamic questions and performance evaluation (MCA major project) | Next.js, Fastify, MySQL, ElevenLabs | [Code](https://github.com/iamnarugopal/ai-interview) |
-| **Online Compiler** | Write and run code in the browser | Next.js, TypeScript, Monaco Editor | [Live](https://narugopal-compiler.vercel.app) · [Code](https://github.com/iamnarugopal/compiler) |
-| **Chess PWA** | Installable chess game against the Stockfish engine | Next.js, TypeScript, chess.js | [Live](https://narugopal-chess.vercel.app) · [Code](https://github.com/iamnarugopal/chess) |
-| **Quiz** | Quiz web app | Next.js, TypeScript, Tailwind CSS | [Live](https://narugopal-funquiz.vercel.app) · [Code](https://github.com/iamnarugopal/quiz) |
-| **Notelo** | Notes app for mobile | React Native, Expo, TypeScript | [Code](https://github.com/iamnarugopal/notelo) |
+| **Gumzo *(in development)*** | Android social chat app with public rooms, private messaging, 15 languages and VIP subscriptions | React Native, Expo, Supabase, Firebase Cloud Messaging, RevenueCat | [Live](https://gumzo.vercel.app) |
+| **Candenix** | AI technical interviews with voice questions, live transcription, scoring and hiring reports (MCA major project) | Next.js, TypeScript, Fastify, MySQL, Gemini, ElevenLabs | [Code](https://github.com/iamnarugopal/ai-interview) |
 
+## Side projects
+
+| Project | What it is | Built with | Links |
+| --- | --- | --- | --- |
+| **Codebench** | Write and run code in the browser in 13 languages | Next.js, TypeScript, Monaco Editor | [Live](https://narugopal-compiler.vercel.app) · [Code](https://github.com/iamnarugopal/compiler) |
+| **Chess PWA** | Installable chess game against the Stockfish engine | Next.js, TypeScript, chess.js | [Live](https://narugopal-chess.vercel.app) · [Code](https://github.com/iamnarugopal/chess) |
+| **Notelo** | Notes app for mobile | React Native, Expo, TypeScript | [Code](https://github.com/iamnarugopal/notelo) |
+| **Fun Quiz** | Create a quiz about yourself and see how friends score | Next.js, TypeScript, MongoDB | [Live](https://narugopal-funquiz.vercel.app) · [Code](https://github.com/iamnarugopal/quiz) |
+| **Blog Platform** | Publish posts and articles with media uploads | MERN, Tailwind CSS, Cloudinary | [Live](https://narugopal-blog.vercel.app) · [Code](https://github.com/iamnarugopal/blog) |
+
+<details>
+<summary><b>More projects</b></summary>
+<br>
+
+| Project | What it is | Built with | Links |
+| --- | --- | --- | --- |
+| **ToDo App** | Manage tasks and to-do lists | MERN | [Live](https://narugopal-todo.vercel.app) · [Code](https://github.com/iamnarugopal/mern-todo) |
+| **Password Generator** | Strong passwords with adjustable length and characters | Next.js, Tailwind CSS | [Live](https://narugopal-password-generator.vercel.app) · [Code](https://github.com/iamnarugopal/password-generator) |
+| **Calculator** | Everyday maths, including percentages | React | [Live](https://narugopal-calculator.vercel.app) · [Code](https://github.com/iamnarugopal/calculator) |
+| **Case Converter** | Convert text between letter cases and copy it | React | [Live](https://narugopal-caseconverter.vercel.app) · [Code](https://github.com/iamnarugopal/case-converter) |
+| **MovieHub** | Search movies and TV shows | Next.js, TMDB API | [Code](https://github.com/iamnarugopal/moviehub) |
+
+</details>
+
+More details on my [portfolio](https://narugopal.vercel.app/#projects).
 
 ## Tech stack
 
